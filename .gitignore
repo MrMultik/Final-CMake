@@ -1,0 +1,48 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+# Build directories
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.ninja
+
+# Compiled objects
+*.obj
+*.o
+*.lo
+*.la
+*.al
+*.libs
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.exe
+*.ilk
+*.pdb
+*.idb
+*.ipch
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Misc
+*.user
+*.log
+
+# Do not ignore project source and config files (they are needed)
+# Keep config.json and requests.json under source control by default
+*.zip
